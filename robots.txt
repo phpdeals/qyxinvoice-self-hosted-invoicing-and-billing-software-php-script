@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/qyxinvoice-self-hosted-invoicing-and-billing-software-php-script/sitemap.xml
